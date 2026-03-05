@@ -1,0 +1,11 @@
+Các bước đóng gói (để Linh làm thôi):
+.\python_env\python.exe -m pip install -r requirements.txt
+
+Tạo file .bat:
+copy:
+
+@echo off
+title HE THONG QUAN LY KHO HANG
+echo Dang khoi dong may chu... Vui long doi giay lat!
+.\python_env\python.exe app.py
+pause

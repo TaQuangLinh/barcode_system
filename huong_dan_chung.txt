@@ -1,0 +1,19 @@
+
+    Đây là toàn bộ App quét mã vạch cho kho hàng vừa và nhỏ
+
+1. Có các bước chính như sau: tải dữ liệu kho lên, tra và tìm hàng, xuất file kết quả và dựa vào file đó bôi xanh lại
+    file gốc trên Google Sheet (GS).
+2. Tải dữ liệu kho: ta tải dữ liệu gốc từ GS về local; thực hiện chỉnh sửa nhỏ file gốc, vào folder chuyen_doi_data
+    và chạy các file .py; upload các file sau xử lý lên hệ thống.
+3. Tra và tìm hàng, xuất file: chạy app.py hoặc chạy file .bat (với sản phẩm gửi đi) và truy cập vào đường dẫn web
+    nội bộ hiện ra, đăng nhập tài khoản Quản lý, bắt đầu ca -> Tra hàng với máy quét hoặc Gõ tay.
+    Sau khi Chốt ca, lưu lại file dữ liệu vào 1 folder riêng với định dạng file ví dụ như sau: ca1_ngay06032026
+    (ca 1 của ngày 6/3/2026).
+4. Bôi xanh file gốc trên GS: vào folder boi_xanh_data, thay đổi đường dẫn chi tiết cho phù hợp với data chốt ca của
+    ngày hôm đó, tiến hành chạy 2 file .py trong folder và kiểm tra với file .txt được xuất ra.
+    Có thể đối chiếu kết quả với file chốt ca với hàm COUNTIF().
+    Các đơn không được bôi (thường ở 1 số sheet của LQT YAHOO) thì ta bôi thủ công.
+    Lưu ý: số lượng tổng đơn trên file kiểm tra sẽ nhiều hơn 1 đơn so với file chốt ca do xét cả dòng cuối cùng của
+    file chốt ca có ghi tổng số đơn quét trong ca.
+5. Cần kiểm tra định kì bảo mật, database trên mongo db, xóa bớt dữ liệu dư thừa và thêm dữ liệu mới thường xuyên!!
+

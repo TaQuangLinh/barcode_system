@@ -1,0 +1,8 @@
+Các phiên bản:
+0.0: hoàn thiện các chức năng cơ bản.
+1.0: cập nhật giao diện đẹp mắt.
+2.0: sửa lỗi không kết nối máy chủ.
+3.0: bổ sung thêm cột Tên bảng vào file kết quả cuối ca.
+4.0: bổ sung tính năng đọc tên người mua hàng khi quét thành công và fix không hiện nút OK khi tìm thấy hàng.
+
+
